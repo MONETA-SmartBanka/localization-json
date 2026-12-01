@@ -1,0 +1,25 @@
+{
+    "scenes": {
+        "list": {
+            "title": "Standing orders",
+            "newStandingOrderButton": "New standing order",
+            "nextPayment": "Next payment: {{date}}",
+            "restrictedMessage": "Due to a temporary limitation in Smart Bank, it is currently not possible to create new payment orders. We are working intensively to resolve the issue.",
+            "emptyPlaceholder": {
+                "title": "You do not have any standing orders yet",
+                "body": "Standing orders will make it easier for you to pay regularly. Create a standing order that will be sent automatically according to your chosen recurrence.\n\nOur clients use standing orders, for example, for monthly rent payments, insurance or pocket money."
+            },
+            "deleteDialog": {
+                "confirmButton": "Delete"
+            }
+        },
+        "detail": {
+            "editButton": "Edit standing order",
+            "deleteButton": "Delete standing order"
+        }
+    },
+    "deleteResult": {
+        "success": "The standing order has been successfully deleted.",
+        "failure": "The standing order could not be deleted."
+    }
+}
