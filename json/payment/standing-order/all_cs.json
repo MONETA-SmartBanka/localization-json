@@ -11,11 +11,14 @@
             },
             "deleteDialog": {
                 "confirmButton": "Odstranit"
-            }
+            },
+            "expirationMessage": "{{date}} skončí platnost tohoto trvalého příkazu. Chcete ho <a href=\"sb://standing_order_edit\">prodloužit</a>?",
+            "expirationDateFormat": "d. M. yyyy"
         },
         "detail": {
             "editButton": "Upravit trvalý příkaz",
-            "deleteButton": "Smazat trvalý příkaz"
+            "deleteButton": "Smazat trvalý příkaz",
+            "expirationMessage": "{{date}} skončí platnost tohoto trvalého příkazu. Pokud ho chcete prodloužit, upravte ho."
         }
     },
     "deleteResult": {

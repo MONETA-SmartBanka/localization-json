@@ -11,11 +11,14 @@
             },
             "deleteDialog": {
                 "confirmButton": "Delete"
-            }
+            },
+            "expirationMessage": "This standing order expires on {{date}}. <a href=\"sb://standing_order_edit\">Would you like to extend it</a>?",
+            "expirationDateFormat": "d MMM yyyy"
         },
         "detail": {
             "editButton": "Edit standing order",
-            "deleteButton": "Delete standing order"
+            "deleteButton": "Delete standing order",
+            "expirationMessage": "This standing order expires on {{date}}. To extend it, please edit the standing order."
         }
     },
     "deleteResult": {
