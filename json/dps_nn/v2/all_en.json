@@ -25,24 +25,24 @@
             "calculator": {
                 "title": "Supplementary Pension Savings",
                 "detail": "Save up for retirement with state contribution and tax credit",
-                "chooseStrategy": "Vyberte si strategii",
+                "chooseStrategy": "Choose your strategy",
                 "tabs": {
-                    "lcs": "Strategie životního cyklu",
-                    "custom": "Vlastní rozložení"
+                    "lcs": "Lifecycle strategy",
+                    "custom": "Custom allocation"
                 },
                 "graphTitle": "Retire with",
                 "yourContribution": "Deposited",
                 "valorization": "Appreciation and contributions",
                 "stateContributionAnnual": "State contribution<br><b>{0}</b> a year",
                 "taxSavingsAnnual": "Tax credit<br><b>{0}</b> a year",
-                "monthlyDeposit": "Your monthly deposit",
+                "monthlyDeposit": "Your monthly\ncontribution",
                 "employerContribution": "Employer contribution",
-                "expectedAppreciation": "Expected appreciation",
-                "expectedAppreciationInfo": "Očekávané průměrné roční zhodnocení. Celkové zhodnocení je pouze orientační a závisí na reálné výkonnosti fondů a výběru Vaší strategie.",
+                "expectedAppreciation": "Expected return",
+                "expectedAppreciationInfo": "Expected average annual return. The total return shown is illustrative only and depends on actual fund performance and the strategy you choose.",
                 "expectedAppreciationOptions": {
-                    "Konzervativní": 2,
-                    "Vyvážená": 4,
-                    "Růstová": 6
+                    "Conservative": 2,
+                    "Balanced": 4,
+                    "Growth": 6
                 },
                 "benefitsTitle": "Benefits of Pension Savings",
                 "benefits": [
@@ -52,41 +52,41 @@
                     "This offer has been realized in collaboration with NN Penzijní společnost"
                 ],
                 "lcsBenefits": {
-                    "title": "Spoření, které se mění spolu s Vámi",
-                    "description": "Strategie spoření se postupem času více zaměřuje na ochranu naspořených peněz.",
+                    "title": "Savings that adapt with you",
+                    "description": "Over time, the strategy gradually shifts towards protecting your savings.",
                     "benefits": [
                         {
                             "id": "timeForGrowth",
-                            "title": "Když máte do důchodu daleko, peníze mají větší prostor pro růst",
-                            "description": "Když máte do důchodu ještě daleko, strategie může využívat dynamičtější investice s větším potenciálem zhodnocení."
+                            "title": "More growth potential when retirement is still far away",
+                            "description": "When retirement is still a long way off, the strategy can use more dynamic investments with greater growth potential."
                         },
                         {
                             "id": "ageAdaptation",
-                            "title": "Strategie se postupně přizpůsobuje Vašemu věku",
-                            "description": "Rozložení Vašich úspor mezi fondy se automaticky upravuje. Nemusíte sami hlídat, kdy a kam peníze přesunout."
+                            "title": "The strategy adjusts over time",
+                            "description": "Your savings are automatically reallocated between funds, so you don’t need to decide when or where to move them."
                         },
                         {
                             "id": "preRetirementProtection",
-                            "title": "Před důchodem více chrání úspory",
-                            "description": "Čím blíže jste důchodu, tím větší část úspor se přesouvá do konzervativnějších investic."
+                            "title": "More protection as retirement approaches",
+                            "description": "As you get closer to retirement, more of your savings is moved into lower-risk investments."
                         }
                     ]
                 },
-                "existingInfo": "Pokud už máte Doplňkové penzijní spoření nebo Penzijní připojištění, je potřeba stávající smlouvu převést nebo zrušit. S tím Vám rádi pomůžeme na našich pobočkách.",
-                "secondaryButton": "More information",
+                "existingInfo": "If you already have Supplementary Pension Savings or Pension Insurance, you’ll need to transfer or cancel your existing plan. We’ll be happy to help at any of our branches.",
+                "secondaryButton": "Learn more",
                 "primaryButton": "Start saving",
-                "primaryButtonCustom": "Chci vlastní strategii",
-                "primaryButtonLCS": "Chci strategii životního cyklu",
+                "primaryButtonCustom": "Choose my own strategy",
+                "primaryButtonLCS": "Choose Lifecycle strategy",
                 "infoPage": {
-                    "lifecycleChartDescription": "Graf zobrazuje, jak se rozložení fondů automaticky mění od 45 do 67 let.",
-                    "titlePlaceholder": "Jak to může vypadat v {0} letech",
+                    "lifecycleChartDescription": "The chart shows how your fund allocation changes automatically from age 45 to 67.",
+                    "titlePlaceholder": "What your savings could look like at {0}",
                     "yourContribution": "Your monthly deposit",
-                    "fromEmployer": "Employer contribution",
-                    "fromState": "State contribution",
-                    "appreciation": "appreciation",
-                    "total": "total",
-                    "infoPlaceholder": "The total return is only an estimate and depends on the actual performance of the funds and your chosen strategy.<br><br>Naspořená částka je uvedena za období od teď do vašeho dovršení {0} let (tedy za následujících {1}).<br><br>Slevy na daních a příspěvky od státu v plné výši platí pouze za předpokladu, že si peníze vyberete až po dovršení {0} let.",
-                    "secondaryButton": "More information",
+                    "fromEmployer": "Employer contributions",
+                    "fromState": "State contributions",
+                    "appreciation": "Investment returns",
+                    "total": "Total",
+                    "infoPlaceholder": "Returns are illustrative only and depend on actual fund performance and the strategy you choose.<br><br>The projected amount is based on the period from now until you turn 60 — the next 23 years.<br><br>Full tax benefits and state contributions apply only if you withdraw your savings after you turn 60.",
+                    "secondaryButton": "More information about funds",
                     "secondaryButtonSzc": "More information about the strategy"
                 }
             },
@@ -654,8 +654,6 @@
                 "title": "Help",
                 "detail": "With a state contribution of up to CZK 2,760 per year, saving for retirement is easier. You can also take advantage of a tax credit of up to CZK 3,600 per year.",
                 "detailParameterizable": "With a state contribution of up to {0} per year, saving for retirement is easier. You can also take advantage of a tax credit of up to {1} per year.",
-                "detailValuesUpTo30": ["CZK 4 080 ", "CZK 7 200 "],
-                "detailValuesOver30": ["CZK 4 080 ", "CZK 7 200 "],
                 "iconBullets": [
                     {
                         "icon": "starsAltFill",
