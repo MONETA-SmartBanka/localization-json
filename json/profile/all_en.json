@@ -102,5 +102,32 @@
             "contacts": "Open contacts",
             "logout": "Log out"
         }
+    },
+    "profiles": {
+        "overview": {
+            "title": "Manage profiles",
+            "backButton": "Back",
+            "contactsButton": "Open contacts",
+            "addProfileButton": "Add profile",
+            "searchPlaceholder": "Profile name",
+            "loggedIn": "Logged in",
+            "emptySearch": {
+                "title": "No profile found",
+                "description": "Try searching for a different profile name."
+            },
+            "sections": {
+                "_todo": "TODO: TBD, needs to be confirmed with BE whether these texts come from BE.",
+                "own": "Your profiles",
+                "eDisponent": "eDisponent access to accounts",
+                "statutory": "Statutory profiles"
+            },
+            "profileTypes": {
+                "_todo": "TODO: TBD, needs to be confirmed with BE whether these texts come from BE.",
+                "personal": "Personal",
+                "business": "Business",
+                "managingDirector": "Managing director",
+                "chairman": "Chairman"
+            }
+        }
     }
 }
