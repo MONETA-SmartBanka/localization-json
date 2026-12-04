@@ -1,0 +1,118 @@
+{
+    "integrations": {
+        "title": "Smart Services and Discounts",
+        "availableServicesTitle": "Available services and discounts",
+        "availableServices": [
+            {
+                "id": "FAKTUROID",
+                "title": "Fakturoid",
+                "imageUrl": "/cbl_images/salespoints/nsb/4000002-fakturoid.png",
+                "bullets": [
+                    {
+                        "text": "Invoice directly from your bank. Quick, easy and with discounts up to <green>50 %</green>."
+                    }
+                ],
+                "primaryButton": {
+                    "text": "Learn more",
+                    "actionType": "APPPAGE",
+                    "actionValue": "INTEGRATIONS_FAKTUROID_PROMO"
+                },
+                "deepLink": "INTEGRATIONS_FAKTUROID_PROMO"
+            },
+            {
+                "id": "DHL_PPL",
+                "title": "DHL and PPL",
+                "subtitle": "Save on shipping fees:",
+                "imageUrl": "/cbl_images/salespoints/nsb/4000002-dhl-ppl.png",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "text": "from 60 % worldwide"
+                    },
+                    {
+                        "icon": "tickFill",
+                        "text": "from 30 % domestically"
+                    }
+                ],
+                "primaryButton": {
+                    "icon": "linkExternalFill",
+                    "text": "Get discount",
+                    "actionType": "OPENURL",
+                    "actionValue": "https://www.dhlservicepoint.cz/moneta/"
+                },
+                "message": {
+                    "icon": "circleInfo",
+                    "text": "If you are already using the discount, please disregard this offer.\nInformation might take a moment to update."
+                },
+                "deepLink": ""
+            },
+            {
+                "id": "EVO_PAYMENTS",
+                "imageUrl": "/cbl_images/salespoints/nsb/4000002-atm-vertical-fill.png",
+                "title": "Payment terminal FREE for 6 months",
+                "subtitle": "Start accepting payments with ease!",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "text": "You’ll get the terminal with no rental, service, or setup fees for 6 months."
+                    }
+                ],
+                "primaryButton": {
+                    "icon": "linkExternalFill",
+                    "text": "Get the offer",
+                    "actionType": "OPENURL",
+                    "actionValue": "https://www.moneta.cz/ucty-a-karty/platebni-terminaly"
+                },
+                "message": {
+                    "icon": "circleInfo",
+                    "text": "Already using the discounts? We’re glad to hear that.\nWe’ll update this page soon."
+                },
+                "deepLink": ""
+            }
+        ],
+        "activatedServicesTitle": "Active services and discounts",
+        "activatedServices": [
+            {
+                "id": "FAKTUROID",
+                "title": "Fakturoid",
+                "imageUrl": "/cbl_images/salespoints/nsb/4000002-fakturoid.png",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "text": "Your invoices in your Moneta account"
+                    }
+                ],
+                "primaryButton": {
+                    "text": "Invoice Overview",
+                    "actionType": "APPPAGE",
+                    "actionValue": "INTEGRATIONS_FAKTUROID_INVOICES_OVERVIEW"
+                },
+                "deepLink": "INTEGRATIONS_FAKTUROID_INVOICES_OVERVIEW"
+            },
+            {
+                "id": "EVO_PAYMENTS",
+                "imageUrl": "/cbl_images/salespoints/nsb/4000002-atm-vertical-fill.png",
+                "title": "Payment terminal FREE for 6 months",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "text": "The discount is active!"
+                    }
+                ],
+                "deepLink": ""
+            },
+            {
+                "id": "DHL_PPL",
+                "title": "DHL and PPL",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "text": "The discount is active!"
+                    }
+                ],
+                "deepLink": ""
+            }
+        ],
+        "apiPartnersTitle": "API partners"
+    }
+}
