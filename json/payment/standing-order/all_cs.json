@@ -1,0 +1,28 @@
+{
+    "scenes": {
+        "list": {
+            "title": "Trvalé příkazy",
+            "newStandingOrderButton": "Nový trvalý příkaz",
+            "nextPayment": "Příští platba: {{date}}",
+            "restrictedMessage": "Kvůli dočasnému omezení Smart Banky není možné vytvořit nové příkazy. Na odstranění potíží intenzivně pracujeme.",
+            "emptyPlaceholder": {
+                "title": "Zatím nemáte žádné trvalé příkazy",
+                "body": "Trvalé příkazy Vám usnadní pravidelné placení. Vytvořte si trvalý příkaz, který se bude automaticky odesílat podle Vámi zvoleného opakování.\n\nNaši klienti využívají trvalé příkazy např. pro měsíční platby nájemného, pojištění nebo kapesného."
+            },
+            "deleteDialog": {
+                "confirmButton": "Odstranit"
+            },
+            "expirationMessage": "{{date}} skončí platnost tohoto trvalého příkazu. Chcete ho <a href=\"sb://standing_order_edit\">prodloužit</a>?",
+            "expirationDateFormat": "d. M. yyyy"
+        },
+        "detail": {
+            "editButton": "Upravit trvalý příkaz",
+            "deleteButton": "Smazat trvalý příkaz",
+            "expirationMessage": "{{date}} skončí platnost tohoto trvalého příkazu. Pokud ho chcete prodloužit, upravte ho."
+        }
+    },
+    "deleteResult": {
+        "success": "Smazání trvalého příkazu proběhlo úspěšně",
+        "failure": "Smazání trvalého příkazu proběhlo neúspěšně."
+    }
+}

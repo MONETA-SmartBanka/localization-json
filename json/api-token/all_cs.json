@@ -1,4 +1,285 @@
 {
+    "scenes": {
+        "promo": {
+            "pages": [
+                {
+                    "title": "MONETA API",
+                    "detail": "MONETA API bezpečně propojí Vaše účty s účetními programy, firemními systémy i dalšími aplikacemi. Zůstatky, transakce i platby pak máte přímo tam, kde pracujete.",
+                    "bulletsTitle": "Co Vám MONETA API přinese",
+                    "bullets": [
+                        "Přehled o účtech a platbách přímo ve Vašem programu nebo aplikaci",
+                        "Výpisy se stáhnou a platby s fakturami spárují samy",
+                        "Platby, i hromadné, zadáte rovnou ze svého programu"
+                    ],
+                    "nextPageButton": "Co je partnerské API?"
+                },
+                {
+                    "title": "Co je partnerské API?",
+                    "detail": "Partnerské API je bezpečné propojení mezi Vaším účtem a programem, který používáte při podnikání, například účetnictvím. Banka a program si díky němu samy předávají informace a Vy už nic nepřepisujete.",
+                    "bulletsTitle": "Co si program s Monetou může vyměnit",
+                    "bullets": [
+                        "Zůstatky a pohyby na účtech, včetně plateb kartou",
+                        "Bankovní výpisy a přehled zadaných plateb",
+                        "Nové platby, které připravíte v programu"
+                    ],
+                    "partnersLink": {
+                        "title": "Dostupní API partneři",
+                        "detail": "Podívejte se, se kterými aplikacemi můžete své bankovnictví snadno a rychle propojit.",
+                        "url": "https://www.moneta.cz/zivnostnici-a-firmy/api"
+                    },
+                    "nextPageButton": "Co je token?"
+                },
+                {
+                    "title": "Co je token?",
+                    "detail": "Token je klíč k propojení, které jste poznali na předchozí stránce. Vytvoříte si ho ve svém bankovnictví a vložíte do programu, ať už partnerského, nebo vlastního. Program se jím v bance prokáže a získá přístup jen k údajům, které mu povolíte.",
+                    "bulletsTitle": "Vše máte pod kontrolou",
+                    "bullets": [
+                        "Sami určíte, ke kterým účtům a údajům má program přístup",
+                        "Token platí 90 dní, s možností automatického prodloužení",
+                        "Token můžete kdykoli zrušit a přestane platit všude, kde jste ho použili",
+                        "Tokenů si můžete vytvořit víc, každý s jinými právy"
+                    ],
+                    "nextPageButton": "Co je token?"
+                }
+            ],
+            "primaryButton": "Aktivovat službu zdarma"
+        },
+        "contract": {
+            "title": "Aktivace služby MONETA API",
+            "detail": "Aby bylo možné službu využívat, je potřeba Váš souhlas s Produktovými podmínkami.",
+            "message": "Sjednáním služby API Klient souhlasí se <a href=\"https://www.moneta.cz/documents/20143/29112832/mmb-zpp-sluzby-pristupu-api-15112024.pdf\">Základními Produktovými podmínkami</a> služby přístupu na platební účet prostřednictvím aplikačního rozhraní.",
+            "primaryButton": "Rozumím a souhlasím",
+            "secondaryButton": "Nesouhlasím"
+        },
+        "signByUs": {
+            "title": "Teď to musíme podepsat my, chvilku strpení prosím."
+        },
+        "activationVictory": {
+            "title": "Hotovo!",
+            "detail": "Služba MONETA API byla úspěšně aktivována. Můžete začít vytvořením nového tokenu nebo si prohlédnout seznam dostupných API partnerů.",
+            "partnersLink": {
+                "title": "Dostupní API partneři",
+                "detail": "Podívejte se, se kterými aplikacemi můžete své bankovnictví snadno a rychle propojit.",
+                "url": "https://www.moneta.cz/zivnostnici-a-firmy/api"
+            },
+            "primaryButton": "Vytvořit nový token",
+            "secondaryButton": "Přehled API tokenů"
+        },
+        "approvalPendingVictory": {
+            "title": "Produktové podmínky byly odeslány k podpisu dalším schvalovatelům v souladu s podpisovými pravidly",
+            "primaryButton": "Přejít na Nastavení"
+        },
+        "overview": {
+            "title": "Přehled API Tokenů",
+            "createTokenButton": "Vytvořit token",
+            "tokensTab": "Tokeny",
+            "accountsTab": "Účty",
+            "searchPlaceholder": "Vyhledat…",
+            "tokenExpiration": "Datum platnosti",
+            "accountTokenCount": "Počet tokenů",
+            "tokensEmpty": {
+                "title": "Zatím tu nemáte žádný token",
+                "detail": "Vytvořte ho tlačítkem Vytvořit token vpravo nahoře."
+            },
+            "tokensSearchEmpty": {
+                "title": "Nebyly nalezeny žádné tokeny"
+            },
+            "accountsSearchEmpty": {
+                "title": "Nebyly nalezeny žádné účty"
+            },
+            "actionsSheet": {
+                "bulkActionsTitle": "Hromadné akce",
+                "renewTokens": "Prodloužit tokeny",
+                "revokeTokens": "Odebrat tokeny",
+                "serviceTitle": "Správa MONETA API",
+                "serviceDetail": "Detail služby"
+            },
+            "accountTokensSheet": {
+                "title": "Přehled tokenů k účtu",
+                "empty": "K tomuto účtu zatím nemáte žádný token"
+            }
+        },
+        "tokenDetail": {
+            "title": "Token {0}",
+            "renewAction": "Prodloužit",
+            "showAction": "Zobrazit",
+            "deleteAction": "Smazat",
+            "permissionsAction": "Oprávnění",
+            "sectionTitle": "Detail tokenu",
+            "name": "Název",
+            "expiration": "Platnost do",
+            "autoRenewal": "Automatické prodloužení",
+            "autoRenewalActive": "Aktivní",
+            "autoRenewalInactive": "Neaktivní",
+            "codeDialog": {
+                "title": "Kód tokenu",
+                "copyButton": "Zkopírovat",
+                "closeButton": "Zavřít"
+            }
+        },
+        "tokenPermissions": {
+            "title": "Oprávnění nastavíte v Internet Bance",
+            "detail": "V Smart Bance to zatím nejde. Oprávnění tokenů můžete nastavit ve správě Moneta API v nastavení Internet Banky.",
+            "primaryButton": "Zpět na detail tokenu"
+        },
+        "createToken": {
+            "title": "Vytvoření tokenu",
+            "accountsTitle": "Účty",
+            "accountsDetail": "Token umožní jak partnerským, tak vlastním programům přístup k informacím o vybraných účtech.",
+            "addAccountButton": "Přidat účet",
+            "accountsRequiredError": "Musíte vybrat minimálně jeden účet.",
+            "tokenDetailTitle": "Detail tokenu",
+            "nameLabel": "Název",
+            "nameInvalidError": "Název může obsahovat nejvýše 30 písmen a číslic.",
+            "requiredFieldError": "Toto pole je povinné",
+            "expiration": "Platnost do",
+            "autoRenewalTitle": "Automatické prodloužení",
+            "autoRenewalDetail": "Token platí 90 dní. Stačí se během té doby přihlásit do bankovnictví a prodlouží se sám.",
+            "permissionsTitle": "Oprávnění tokenu",
+            "permissionsDetail": "Oprávnění platí pro všechny přidané účty. Oprávnění tokenu můžete kdykoli změnit v Internet Bance.",
+            "permissionPassiveTitle": "Pasivní",
+            "permissionPassiveDetail": "Token uvidí například historii transakcí nebo výpisy, ale nic nemůže zadat ani změnit.",
+            "permissionActiveTitle": "Aktivní",
+            "permissionActiveDetail": "Token má k produktu plný přístup. Může zadávat platby a měnit nastavení a vidí vše jako u pasivního oprávnění.",
+            "primaryButton": "Pokračovat",
+            "accountSelector": {
+                "title": "Vyberte účet",
+                "searchPlaceholder": "Hledat",
+                "currentAccounts": "Běžné účty",
+                "savingAccounts": "Spořicí účty",
+                "removeSelectionButton": "Odstranit výběr",
+                "empty": "Nebyly nalezeny žádné účty"
+            }
+        },
+        "createTokenVictory": {
+            "title": "API token je vytvořený",
+            "detail": "Token platí 90 dní a kdykoli ho můžete prodloužit. Se zapnutým automatickým prodlužováním se stačí během této doby přihlásit do bankovnictví a prodlouží se sám.",
+            "bullets": [
+                {
+                    "title": "Token sdílejte jen se službami, kterým důvěřujete. Token zpřístupní informace o účtech, které jste k němu přidali."
+                },
+                {
+                    "title": "Oprávnění tokenu můžete kdykoli změnit v Přehledu účtů a tokenů"
+                },
+                {
+                    "title": "Platnost tokenu se řídí Produktovými podmínkami a může se změnit.",
+                    "detail": "O každé změně Vám dáme vědět."
+                }
+            ],
+            "primaryButton": "Přejít na přehled tokenů"
+        },
+        "renewTokens": {
+            "title": "Prodloužení tokenů",
+            "tokenExpiration": "Datum platnosti",
+            "autoRenewalTitle": "Automatické prodloužení",
+            "autoRenewalDetail": "Token platí 90 dní. Stačí se během té doby přihlásit do bankovnictví a prodlouží se sám.",
+            "primaryButton": "Pokračovat"
+        },
+        "renewTokensVictory": {
+            "title": "API tokeny byly úspěšně prodlouženy",
+            "detail": "Token platí 90 dní a kdykoli ho můžete prodloužit. Se zapnutým automatickým prodlužováním se stačí během této doby přihlásit do bankovnictví a prodlouží se sám.",
+            "bullets": [
+                {
+                    "title": "Token nedávejte nikomu, koho neznáte. Získal by s ním přístup k Vašemu bankovnictví."
+                },
+                {
+                    "title": "Oprávnění tokenu můžete kdykoli změnit v jeho nastavení v Přehledu účtů a tokenů."
+                },
+                {
+                    "title": "Platnost tokenu se řídí Produktovými podmínkami a může se změnit.",
+                    "detail": "O každé změně Vám dáme vědět."
+                }
+            ],
+            "primaryButton": "Zpět na přehled tokenů"
+        },
+        "revokeTokens": {
+            "title": "Odebrání tokenů",
+            "tokenExpiration": "Datum platnosti",
+            "primaryButton": "Pokračovat",
+            "confirmation": {
+                "titleSingle": "Odebrat token?",
+                "detailSingle": "Token <b>{0}</b> trvale odebereme ze všech účtů, ke kterým je přiřazen. Tuto akci nelze vrátit zpět.",
+                "titleMultiple": "Odebrat tokeny?",
+                "detailMultiple": "Tokeny <b>{0}</b> trvale odebereme ze všech účtů, ke kterým jsou přiřazeny. Tuto akci nelze vrátit zpět.",
+                "primaryButton": "Pokračovat",
+                "secondaryButton": "Zpět"
+            }
+        },
+        "revokeTokensVictory": {
+            "titleSingle": "API token byl úspěšně odebrán",
+            "titleMultiple": "API tokeny byly úspěšně odebrány",
+            "primaryButton": "Přejít na přehled tokenů"
+        },
+        "serviceDetail": {
+            "title": "Informace o službě",
+            "status": "Stav",
+            "statusSigned": "Aktivní",
+            "statusNotSigned": "Neaktivní",
+            "statusSigning": "Aktivuje se",
+            "statusTerminating": "Ruší se",
+            "activationDate": "Datum aktivace",
+            "contractNumber": "Číslo kontraktu",
+            "cancelButton": "Zrušit službu",
+            "cancelDialog": {
+                "title": "Zrušení služby MONETA API",
+                "detail": "Zrušením služby MONETA API budou nenávratně vymazány všechny Vaše tokeny. Opravdu si přejete pokračovat?",
+                "primaryButton": "Pokračovat",
+                "secondaryButton": "Zpět"
+            }
+        },
+        "serviceCancelVictory": {
+            "title": "Hotovo!",
+            "detail": "Služba MONETA API byla úspěšně zrušena.",
+            "primaryButton": "Přejít na Přehled"
+        },
+        "help": {
+            "title": "Nápověda",
+            "items": [
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Co je API partner",
+                    "detail": "Program nebo aplikace, která umí MONETA API používat, např. POHODA. Přehled najdete v sekci <a href=\"https://www.moneta.cz/zivnostnici-a-firmy/api\">Dostupní API partneři</a>."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Co je API token",
+                    "detail": "Unikátní klíč, kterým se program, partnerský i vlastní, připojí přes MONETA API k Vašim účtům. Chraňte ho jako heslo a vkládejte jen do programů, kterým důvěřujete."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Jak vytvořím API token",
+                    "detail": "V Přehledu účtů a tokenů zvolte Vytvořit token, vyberte účty, pojmenujte ho a nastavte oprávnění. Kód pak vložte do programu nebo aplikace."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Jaká oprávnění může token mít",
+                    "detail": "Pasivní: jen zobrazí transakce a výpisy.\nAktivní: navíc zadá platby a změní nastavení.\nVlastní: povolíte jen vybrané akce."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Jak dlouho token platí",
+                    "detail": "90 dní. Se zapnutým automatickým prodlužováním stačí se během té doby přihlásit do bankovnictví a token se prodlouží sám."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Jak token upravit nebo zrušit",
+                    "detail": "Účty, oprávnění i platnost změníte v Přehledu účtů a tokenů. Zrušený token přestane fungovat ve všech aplikacích."
+                },
+                {
+                    "icon": "circleInfoFill",
+                    "title": "Potřebujete poradit?",
+                    "detail": "Volejte +420 224 444 555 (Po–Pá 8–17 h) nebo pište na moneta.api@moneta.cz."
+                }
+            ]
+        }
+    },
+    "errorScreens": {
+        "api": {
+            "title": "Omlouváme se, tak tohle nevyšlo",
+            "detail": "Teď nemůžeme pokračovat. Zkuste to prosím za chvíli.",
+            "primaryButton": "Zpět"
+        }
+    },
     "apiToken_textCodeBook": {
         "textCodes": [
             {
