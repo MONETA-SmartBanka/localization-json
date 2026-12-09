@@ -155,6 +155,37 @@
                 "closeButton": "Close",
                 "confirmButton": "Confirm"
             }
+        },
+        "add": {
+            "title": "Add profile",
+            "backButton": "Back",
+            "contactsButton": "Open contacts",
+            "getAccess": {
+                "title": "Get access to another profile",
+                "description": "Scan the QR code from the e-mail invitation with your phone camera and get access to an eDisponent or statutory profile.",
+                "button": "Scan QR code"
+            },
+            "grantAccess": {
+                "title": "Grant access to this profile",
+                "description": "You can set up eDisponent access to this profile for another person in Internet Banka.",
+                "button": "How to do it?"
+            },
+            "grantAccessSheet": {
+                "title": "You can set up access for other people (eDisponents) in Internet Banka",
+                "contactsButton": "Open contacts",
+                "steps": [
+                    "Open Internet Banka and go to Settings, eDisponent management.",
+                    "Click the Add eDisponent button.",
+                    "Fill in the details of the new eDisponent and send them an invitation.",
+                    "The eDisponent will receive the invitation by e-mail, together with instructions on how to activate the access."
+                ]
+            },
+            "branchVictory": {
+                "title": "Visit us\nat a branch",
+                "backButton": "Back",
+                "contactsButton": "Open contacts",
+                "appointmentButton": "Book a branch appointment"
+            }
         }
     }
 }
