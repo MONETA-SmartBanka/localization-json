@@ -679,7 +679,8 @@
                     "title": "Hotovo! S virtuální kartou můžete okamžitě platit",
                     "detail": "Stačí si ji přidat do mobilu.\nNový PIN ke kartě vám zobrazíme v detailu karty ve Smart Bance a Internet Bance."
                 },
-                "primaryButton": "Přejít na Přehled"
+                "primaryButton": "Přejít na Přehled",
+                "kind": "success"
             },
             "waitingAprc": {
                 "plastic": {
@@ -691,7 +692,52 @@
                     "detail": "Až bude žádost podepsaná všemi schvalovateli, bude možné si kartu přidat do mobilu a okamžitě s ní platit.\n\nNový PIN ke kartě poté najdete v detailu karty ve Smart Bance a Internet Bance."
                 },
                 "primaryButton": "Přejít na Přehled",
-                "secondaryButton": "Zobrazit průběh schvalování"
+                "secondaryButton": "Zobrazit průběh schvalování",
+                "kind": "warning"
+            },
+            "pinSetDone": {
+                "plastic": {
+                    "title": "Smlouva je podepsána, teď si vytvoříte PIN ke kartě!",
+                    "detail": "Nyní přejdete k nastavení PINu pro Vaši novou kartu. Zatímco my budeme vše kontrolovat, vy si nastavíte PIN.",
+                    "bullets": [
+                        {
+                            "icon": "dialHandFill",
+                            "title": "Zvolte si 4místný PIN."
+                        },
+                        {
+                            "icon": "shieldBlankFill",
+                            "title": "Vyhněte se snadno odhadnutelným kombinacím, jako je 1234 nebo 1111."
+                        }
+                    ]
+                },
+                "virtual": {
+                    "title": "Smlouva je podepsána, teď si vytvoříte PIN ke kartě!",
+                    "detail": "Nyní přejdete k nastavení PINu pro Vaši novou kartu. Zatímco my budeme vše kontrolovat, vy si nastavíte PIN.",
+                    "bullets": [
+                        {
+                            "icon": "dialHandFill",
+                            "title": "Zvolte si 4místný PIN."
+                        },
+                        {
+                            "icon": "shieldBlankFill",
+                            "title": "Vyhněte se snadno odhadnutelným kombinacím, jako je 1234 nebo 1111."
+                        }
+                    ]
+                },
+                "primaryButton": "Pokračovat",
+                "kind": "warning"
+            },
+            "pinSetWaitingIssuance": {
+                "plastic": {
+                    "title": "Teď musíme vše zkontrolovat",
+                    "detail": "V dalším kroku si nastavte svůj PIN.\nAž bude vše hotovo, pošleme vám SMS."
+                },
+                "virtual": {
+                    "title": "Teď musíme vše zkontrolovat",
+                    "detail": "V dalším kroku si nastavte svůj PIN.\nAž bude vše hotovo, pošleme vám SMS."
+                },
+                "primaryButton": "Pokračovat",
+                "kind": "warning"
             }
         }
     },
