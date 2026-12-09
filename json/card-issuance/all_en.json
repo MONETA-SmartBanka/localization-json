@@ -696,46 +696,24 @@
                 "kind": "warning"
             },
             "pinSetDone": {
-                "plastic": {
-                    "title": "The contract is signed, now let’s create your card PIN!",
-                    "detail": "You’ll now set up the PIN for your new card. While we check everything, you can set your PIN.",
-                    "bullets": [
-                        {
-                            "icon": "dialHandFill",
-                            "title": "Choose a 4-digit PIN."
-                        },
-                        {
-                            "icon": "shieldBlankFill",
-                            "title": "Avoid easy-to-guess combinations such as 1234 or 1111."
-                        }
-                    ]
-                },
-                "virtual": {
-                    "title": "The contract is signed, now let’s create your card PIN!",
-                    "detail": "You’ll now set up the PIN for your new card. While we check everything, you can set your PIN.",
-                    "bullets": [
-                        {
-                            "icon": "dialHandFill",
-                            "title": "Choose a 4-digit PIN."
-                        },
-                        {
-                            "icon": "shieldBlankFill",
-                            "title": "Avoid easy-to-guess combinations such as 1234 or 1111."
-                        }
-                    ]
-                },
+                "title": "The contract is signed, now let’s create your card PIN!",
+                "detail": "You’ll now set up the PIN for your new card. While we check everything, you can set your PIN.",
+                "bullets": [
+                    {
+                        "icon": "dialHandFill",
+                        "title": "Choose a 4-digit PIN."
+                    },
+                    {
+                        "icon": "shieldBlankFill",
+                        "title": "Avoid easy-to-guess combinations such as 1234 or 1111."
+                    }
+                ],
                 "primaryButton": "Continue",
                 "kind": "warning"
             },
             "pinSetWaitingIssuance": {
-                "plastic": {
-                    "title": "Now we need to check everything",
-                    "detail": "In the next step, set your PIN.\nOnce everything is ready, we’ll send you an SMS."
-                },
-                "virtual": {
-                    "title": "Now we need to check everything",
-                    "detail": "In the next step, set your PIN.\nOnce everything is ready, we’ll send you an SMS."
-                },
+                "title": "Now we need to check everything",
+                "detail": "In the next step, set your PIN.\nOnce everything is ready, we’ll send you an SMS.",
                 "primaryButton": "Continue",
                 "kind": "warning"
             }
