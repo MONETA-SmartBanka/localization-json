@@ -3,12 +3,12 @@
     "responseObject": {
         "errorScreens": {
             "precontractDisagree": {
-                "title": "Bez souhlasu to bohužel nepůjde",
-                "detail": "Od kontokorentu Vás dělí už jen krůček. Abychom Vám jej mohli poskytnout, potřebujeme od Vás souhlas s předsmluvními informacemi a podpis dispozic a zvláštních ujednání. <b>Máte nějaké dotazy? Pojďme to probrat společně.</b>",
-                "callUs": "Zavolejte nám\nna infolinku",
+                "title": "Můžeme Vám nabídnout pouze tuto částku",
+                "detail": "Pokud si to rozmyslíte a přijmete naši nabídku, budeme rádi.\n\nPo posouzení Vaší úvěruschopnosti Vám nemůžeme poskytnout úvěr v požadované výši. Při posouzení jsme využili automatizované zpracování údajů.\n\nPokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky.",
+                "primaryButton": "Pokračovat ve sjednání",
                 "branch": "Navštivte nás\nna pobočce",
                 "secondaryButton": "Ukončit žádost",
-                "primaryButton": "Pokračovat ve sjednání"
+                "tertiaryButton": "Jak posuzujeme Vaši úvěruschopnost"
             },
             "contractDisagree": {
                 "title": "Bez souhlasu to bohužel nepůjde",
@@ -19,11 +19,11 @@
                 "primaryButton": "Pokračovat ve sjednání"
             },
             "scoringLessDisagree": {
-                "title": "Můžeme Vám nabídnout pouze tuto částku",
-                "detail": "Pokud si to rozmyslíte a přijmete naši nabídku, budeme rádi.\n\nPo posouzení Vaší úvěruschopnosti Vám nemůžeme poskytnout úvěr v požadované výši. Při posouzení jsme využili automatizované zpracování údajů.\n\nPokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky.",
-                "primaryButton": "Pokračovat ve sjednání",
+                "title": "Nic lepšího Vám teď neumíme nabídnout",
+                "detail": "Toto je kontokorent, který jsme připraveni Vám poskytnout. <b>Pokud si to rozmyslíte a přijmete naši nabídku, budeme rádi.</b>",
+                "callUs": "Zavolejte nám\nna infolinku",
                 "secondaryButton": "Ukončit žádost",
-                "tertiaryButton": "Jak posuzujeme Vaši úvěruschopnost"
+                "primaryButton": "Pokračovat ve sjednání"
             },
             "api": {
                 "title": "Omlouváme se, tak tohle nevyšlo",
@@ -140,8 +140,8 @@
                     "<b>Stačí, když Vám na účet měsíčně dorazí alespoň {{minCreditMonthlyAmount}} CZK</b> - do této částky se nezapočítávají převody z jakéhokoliv Vašeho účtu vedeného u nás, včetně spořicího účtu nebo podnikatelských účtů, převody z vnitřních účtů a příjem z kreditních úroků z prostředků na Vašich účtech.",
                     "<b>Zřízení, vedení i zrušení zdarma</b> - sami se můžete rozhodnout, kdy kontokorent přestanete využívat, nebo jej zcela zrušíte."
                 ],
-                "detail": "Všechny informace o kontokorentu Flexikredit najdete na <a href=\"https://www.moneta.cz/pujcky-a-uvery/kontokorent\">našem webu</a>. Nabídka spotřebitelského úvěru byla připravena na základě automatizovaného zpracování osobních údajů.",
-                "infoAutomatic": "Nabídka spotřebitelského úvěru byla připravena na základě automatizovaného zpracování osobních údajů.",
+                "detail": "Všechny informace o kontokorentu Flexikredit najdete na <a href=\"https://www.moneta.cz/pujcky-a-uvery/kontokorent\">našem webu</a>. Nabídku spotřebitelského úvěru jsme pro Vás připravili na základě automatizovaného zpracování osobních údajů.",
+                "infoAutomatic": "Nabídku spotřebitelského úvěru jsme pro Vás připravili na základě automatizovaného zpracování osobních údajů.",
                 "secondaryButton": "Potřebuji více než 30 000 CZK",
                 "primaryButton": "Pokračovat"
             },
@@ -921,7 +921,7 @@
             },
             "scoringNok": {
                 "title": "Vaši žádost jsme po posouzení úvěruschopnosti nemohli schválit",
-                "detail": "Při posouzení jsme využili automatizované zpracování údajů. Pokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky.\n\nPokud máte finanční potíže, můžete se obrátit také na poskytovatele dluhového poradenství. Kontaktní údaje jsou dostupné na <a href=\"https://financnigramotnost.gov.cz/\">https://financnigramotnost.gov.cz/</a>",
+                "detail": "Při posouzení jsme využili automatizované zpracování údajů. Pokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky.\n\nPokud máte finanční potíže, můžete se obrátit také na poskytovatele dluhového poradenství. Kontaktní údaje jsou dostupné na <a href=\"https://financnigramotnost.gov.cz/\">https://financnigramotnost.gov.cz/</a>",
                 "primaryButton": "Ukončit žádost",
                 "tertiaryButton": "Jak posuzujeme Vaši úvěruschopnost"
             },
@@ -935,19 +935,19 @@
                 "title": "Jak posuzujeme Vaši úvěruschopnost",
                 "items": [
                     {
-                        "title": "Při posouzení můžeme využít automatizované zpracování osobních údajů. Vycházíme přitom z informací uvedených v žádosti, z doložených dokumentů a z údajů, které můžeme ověřit z dalších dostupných zdrojů."
+                        "title": "Při posouzení můžeme využít automatizované zpracování osobních údajů. Vycházíme přitom z informací uvedených v žádosti, z doložených dokumentů a z údajů, které můžeme ověřit z dalších dostupných zdrojů."
                     },
                     {
-                        "title": "Neúplné, nepřesné nebo neaktuální údaje mohou ovlivnit výsledek posouzení. Pokud o úvěr žádá více lidí společně, posuzujeme jejich úvěruschopnost dohromady."
+                        "title": "Neúplné, nepřesné nebo neaktuální údaje mohou ovlivnit výsledek posouzení. Pokud o úvěr žádá více lidí společně, posuzujeme jejich úvěruschopnost dohromady."
                     },
                     {
-                        "title": "Vaše deklarované příjmy ověřujeme podle dokladů o příjmu nebo podle transakcí na účtech vedených u MONETA Money Bank či jiné banky. Ověřujeme také Vaše deklarované výdaje. Pokud se uvedená a zjištěná částka liší, počítáme s tou vyšší."
+                        "title": "Vaše deklarované příjmy ověřujeme podle dokladů o příjmu nebo podle transakcí na účtech vedených u MONETA Money Bank či jiné banky. Ověřujeme také Vaše deklarované výdaje. Pokud se uvedená a zjištěná částka liší, počítáme s tou vyšší."
                     },
                     {
                         "title": "Úvěry a další závazky mimo skupinu MONETA ověřujeme v Bankovním a Nebankovním registru klientských informací."
                     },
                     {
-                        "title": "Pokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky."
+                        "title": "Pokud chcete, můžete na kterékoliv naší pobočce požádat o přezkoumání rozhodnutí pracovníkem banky."
                     }
                 ]
             },

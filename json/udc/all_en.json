@@ -74,14 +74,6 @@
             }
         },
         "disagreement": {
-            "title": "Bez souhlasu to bohužel nepůjde",
-            "detail": "Pokud máte nějaké otázky, rádi vám je zodpovíme na telefonu nebo osobně na kterékoliv naší pobočce.",
-            "callUs": "Zavolejte nám\nna infolinku",
-            "branch": "Naštivte nás\nna pobočce",
-            "primaryButton": "Zpět",
-            "secondaryButton": "Ukončit žádost"
-        },
-        "scoringDisagreement": {
             "title": "We can only offer you this amount",
             "detail": "If you change your mind, you’re welcome to accept our offer.\n\nAfter assessing your creditworthiness, we can’t offer you the loan amount you requested. We used automated data processing in our assessment.\n\nYou can visit any of our branches and ask a member of our staff to review the decision.",
             "callUs": "Call Helpline",
@@ -89,6 +81,14 @@
             "secondaryButton": "End application",
             "primaryButton": "Continue with application",
             "tertiaryButton": "How we assess your creditworthiness"
+        },
+        "scoringDisagreement": {
+            "title": "Není to ono?",
+            "detail": "Sloučení půjček jsme Vám přizpůsobili na míru a nabízíme to nejlepší, co v tuto chvíli máme.\n\nMožná bychom Vám uměli lépe poradit na telefonu. Zavoláme si?",
+            "callUs": "Zavolejte nám na infolinku",
+            "branch": "Navštivte nás na pobočce",
+            "primaryButton": "Zpět",
+            "secondaryButton": "Ukončit žádost"
         },
         "repaymentContractDisagree": {
             "title": "Bez podpisu to bohužel nepůjde",
@@ -157,7 +157,7 @@
                 "Doložíte dokumenty k půjčkám jinde",
                 "Žádost zodpovědně vyhodnotíme",
                 "Vaše půjčky jinde zaplatíme",
-                "Zřídíme jednu sloučenou půjčku u nás\n\nNabídka spotřebitelského úvěru byla připravena na základě automatizovaného zpracování osobních údajů."
+                "Zřídíme jednu sloučenou půjčku u nás\n\nNabídku spotřebitelského úvěru jsme pro Vás připravili na základě automatizovaného zpracování osobních údajů."
             ],
             "richBullets": [
                 {
@@ -186,7 +186,7 @@
                     "title": "Zřídíme jednu sloučenou půjčku u nás"
                 }
             ],
-            "infoAutomatic": "Nabídka spotřebitelského úvěru byla připravena na základě automatizovaného zpracování osobních údajů.",
+            "infoAutomatic": "Nabídku spotřebitelského úvěru jsme pro Vás připravili na základě automatizovaného zpracování osobních údajů.",
             "secondaryButton": "Více informací",
             "secondaryButtonLink": "https://www.moneta.cz/pujcky-a-uvery/slouceni-pujcek",
             "primaryButton": "Jdeme na to"
@@ -900,6 +900,7 @@
             "primaryButton": "Pokračovat",
             "secondaryButton": "Další možnosti",
             "amount": "Splatíme za Vás",
+            "topup": "Navíc vám půjčíme",
             "duration": "Doba splácení",
             "term": "Doba splácení",
             "installment": "Měsíční splátka",
