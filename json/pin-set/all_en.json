@@ -1,0 +1,21 @@
+{
+    "status": "OK",
+    "responseObject": {
+        "scenes": {
+            "createPin": {
+                "title": "Create a PIN for your new card",
+                "description": "Choose one that won't be easy to guess.",
+                "primaryButton": "Continue"
+            },
+            "confirmPin": {
+                "title": "Confirm your PIN",
+                "primaryButton": "Continue",
+                "errorTitle": "Enter PIN again",
+                "errorDescription": "PINs do not match. Please try again."
+            },
+            "sign": {
+                "title": "Confirm with your app passcode"
+            }
+        }
+    }
+}
