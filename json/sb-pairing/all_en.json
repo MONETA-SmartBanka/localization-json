@@ -200,6 +200,11 @@
             "description": "Scan a QR code to continue your application or pair the app.",
             "primaryButton": "Back",
             "secondaryButton": "Where can I find the QR code?"
+        },
+        "additionalProfilePairingDisabled": {
+            "title": "This device is already paired with another client",
+            "description": "Another client is already using Smart Banka on this device. Adding another user profile is therefore not possible.\n\nTo manage another client's accounts, eDisponent access must be set up.",
+            "primaryButton": "Back"
         }
     }
 }
