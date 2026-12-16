@@ -197,9 +197,14 @@
         },
         "unsupportedQRCode": {
             "title": "This QR code cannot be used",
-            "description": "Scan a QR code to continue your application or pair the app.",
+            "description": "Scan a QR code to continue your application.",
             "primaryButton": "Back",
             "secondaryButton": "Where can I find the QR code?"
+        },
+        "additionalProfilePairingDisabled": {
+            "title": "This device is already paired with another client",
+            "description": "Another client is already using Smart Bank on this device. Therefore, it is not possible to add another user profile.\n\nIf you want to manage another client’s accounts, the account owner must grant you eDisponent access.\n\n<b>How do I get eDisponent access?</b>\n\nAsk the account owner to add you as an eDisponent through a MONETA Money Bank branch.",
+            "primaryButton": "Back"
         }
     }
 }
