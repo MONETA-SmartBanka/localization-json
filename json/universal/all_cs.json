@@ -73,7 +73,7 @@
                     }
                 ],
                 "error": "Pro pokračování musíte nejdříve udělit souhlas.",
-                "consent": "Souhlasím s <a href=\"https://www.moneta.cz/documents/20143/11740692/mmb-podminky-programu-odmeny.pdf\">Podmínkami věrnostního programu</a> a se souvisejícím <a href=\"https://www.moneta.cz/documents/20143/11740692/mmb-souhlas-s-programem-odmeny-a-zpracovanim-osobnich-udaju.pdf\">zpracováním mých osobních údajů</a>.",
+                "consent": "Souhlasím s <a href=\"https://www.moneta.cz/documents/20143/11740692/mmb-podminky-programu-odmeny.pdf\">Podmínkami věrnostního programu</a> a se souvisejícím <a href=\"https://www.moneta.cz/documents/20143/11740692/mmb-souhlas-s-programem-odmeny-a-zpracovanim-osobnich-udaju.pdf\">zpracováním mých osobních údajů</a>.",
                 "primaryButton": "Pokračovat",
                 "secondaryButton": "Více o Odměnách"
             },
@@ -189,8 +189,8 @@
             "fraudPopup": {
                 "secureAccount": {
                     "icon": "triangleExclamation",
-                    "title": "Podvodníci útočí přes\nWhatsApp!",
-                    "detail": "Pachatelé se mohou vydávat za vaše děti, rodiče nebo kamarády. Píšou, že nutně potřebují peníze, nebo vás rovnou žádají o zaplacení faktury.\n\nSpoléhají na to, že jim uvěříte ...\n\n<b>Vždy raději zavolejte a ověřte si, že píše opravdu váš blízký.</b>",
+                    "title": "Podvodnící útočí přes\nWhatsApp!",
+                    "detail": "Pachatelé se mohou vydávat za vaše děti, rodiče nebo kamarády. Píšou, že nutně potřebují peníze, nebo vás rovnou žádají o zaplacení faktury.\n\nSpoléhají na to, že jim uvěříte ...\n\n<b>Vždy raději zavolejte a ověřte si, že píše opravdu váš blízký.</b>",
                     "primaryButton": {
                         "actionType": "CLOSE",
                         "actionLabelText": "Rozumím",
@@ -292,7 +292,7 @@
                 "priorityChanged": {
                     "victoryKind": "wait",
                     "title": "Platbu odešleme jako standardní",
-                    "detail": "Z technických důvodů odešleme vaši platbu jako standardní s dnešním datem splatnosti. Pokud potřebujete odeslat platbu okamžitě, zavolejte nám.\n\nV případě, že se nevyjádříte, platbu odešleme jako standardní.\n\nPro více informací volejte <a href=\"tel:+420224446666\">224 446 666</a>.",
+                    "detail": "Z technických důvodů odešleme vaši platbu jako standardní s dnešním datem splatnosti. Pokud potřebujete odeslat platbu okamžitě, zavolejte nám.\n\nV případě, že se nevyjádříte, platbu odešleme jako standardní.\n\nPro vice informací volejte <a href=\"tel:+420224446666\">224 446 666</a>.",
                     "primaryButton": {
                         "actionType": "CONTINUE",
                         "actionLabelText": "Souhlasím, odeslat standardně"
@@ -450,27 +450,30 @@
             },
             "savingsInterestRate": [
                 {
-                    "codes": ["596", "597"],
+                    "codes": [
+                        "596",
+                        "597"
+                    ],
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
                     "description": "Bonus je platný po celou dobu garance.",
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Garantovaný úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
-                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
+                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
                     },
                     "secondBonus": {
                         "title": "Úrokový bonus za aktivitu",
-                        "description": "Získáte ho příští měsíc za minimálně 10 plateb kartou a příjmu na běžném účtu alespoň 15 000 Kč v uplynulém měsíci."
+                        "description": "Získáte ho příští měsíc za minimálně 10 plateb kartou a příjmu na běžném účtu alespoň 15 000 Kč v uplynulém měsíci."
                     },
                     "tiersTitle": "Roční zhodnocení",
                     "tiers": {
@@ -481,27 +484,30 @@
                     }
                 },
                 {
-                    "codes": ["569", "570"],
+                    "codes": [
+                        "569",
+                        "570"
+                    ],
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
                     "description": "Bonus je platný po celou dobu garance.",
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
-                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
+                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
                     },
                     "secondBonus": {
                         "title": "Úrokový bonus za investice",
-                        "description": "Získáte ho za novou investici a celkovou investici k poslednímu dni kalendářního měsíce ve výši minimálně 100 000 Kč."
+                        "description": "Získáte ho za novou investici a celkovou investici k poslednímu dni kalendářního měsíce ve výši minimálně 100 000 Kč."
                     },
                     "tiersTitle": "Roční zhodnocení",
                     "tiers": {
@@ -512,23 +518,25 @@
                     }
                 },
                 {
-                    "codes": ["761"],
+                    "codes": [
+                        "761"
+                    ],
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
                     "description": "Bonus je uveden v podmínkách kampaně na <a href=\"https://www.moneta.cz/sporeni/sporici-ucet-euro\" target=\"_blank\">www.moneta.cz</a>",
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b>",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b>",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
-                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
+                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
                     },
                     "secondBonus": {
                         "title": "Druhý úrokový bonus"
@@ -542,7 +550,9 @@
                     }
                 },
                 {
-                    "codes": ["567"],
+                    "codes": [
+                        "567"
+                    ],
                     "showRepresentativeExample": true,
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
@@ -550,15 +560,15 @@
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>500 000 Kč</b>:\n\nPrvních <b>250 000 Kč</b> je úročeno sazbou <b>4,5 % p. a.</b>\nZbývajících <b>250 000 Kč</b> je úročeno sazbou <b>3,7 % p. a.</b>",
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>500 000 Kč</b>:\n\nPrvních <b>250 000 Kč</b> je úročeno sazbou <b>4,5 % p. a.</b>\nZbývajících <b>250 000 Kč</b> je úročeno sazbou <b>3,7 % p. a.</b>",
                         "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>40 230 EUR</b>:\n\n<b>10 000 EUR</b> je úročen sazbou 4,5 %.\n<b>10 000 EUR</b> je úročen sazbou 3,7 %.\n<b>20 000 EUR</b> je úročen sazbou 3,5 %.\n<b>230 EUR</b> je úročen sazbou 0,01 %."
                     },
                     "secondBonus": {
@@ -573,23 +583,25 @@
                     }
                 },
                 {
-                    "codes": ["575"],
+                    "codes": [
+                        "575"
+                    ],
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
                     "description": "Bonus je platný po celou dobu garance.",
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
-                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
+                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
                     },
                     "secondBonus": {
                         "title": "Druhý úrokový bonus"
@@ -604,23 +616,25 @@
                     "showRepresentativeExample": false
                 },
                 {
-                    "codes": ["default"],
+                    "codes": [
+                        "default"
+                    ],
                     "title": "Zhodnocení {0} se skládá ze standardní úrokové sazby a úrokového bonusu",
                     "titleWithoutBonus": "Zhodnocení {0}",
                     "description": "Bonus je platný po celou dobu garance.",
                     "standardRate": "Standardní úroková sazba",
                     "bonusRate": "Úrokový bonus",
                     "guarantee": "Garance úrokového bonusu",
-                    "rateValue": "{0} p. a.",
+                    "rateValue": "{0} p. a.",
                     "infoMessages": {
-                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
-                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
-                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
-                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "change": "Od {dateFrom} se změní úrok na <b>{rate} p. a.</b>",
+                        "changeWithGuarantee": "Od {dateFrom} se změní bonusový úrok na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "changeWithGuaranteeDashboard": "Od {dateFrom} se změní zhodnocení na <b>{rate} p. a.</b> s garancí do <b>{dateTo}</b>.",
+                        "extension": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
+                        "extensionDashboard": "Sazbu <b>{rate} p. a.</b> prodlužujeme <b>až do {dateTo}.</b>",
                         "interestTiers": "Vaše peníze se úročí podle pásem, do kterých spadají. Více informací najdete v <a href=\"https://www.moneta.cz/dokumenty-ke-stazeni/sazebniky\">úrokovém lístku</a>.",
-                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
-                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
+                        "representativeExample": "Reprezentativní příklad pro zůstatek <b>1 005 725 Kč</b>:\n\n<b>1 000 000 Kč</b> je úročen sazbou 2,6 %.\n<b>5 725 Kč</b> je úročen sazbou 0,5 %.",
+                        "representativeExampleEUR": "Reprezentativní příklad pro zůstatek <b>4 200 EUR</b>:\n\n<b>4 000 EUR</b> je úročen sazbou 2,6 %.\n<b>200 EUR</b> je úročen sazbou 0,5 %."
                     },
                     "secondBonus": {
                         "title": "Druhý úrokový bonus"
@@ -961,7 +975,7 @@
             },
             "smallBusinessScenes": {
                 "banners": {
-                    "noProductName": "Získejte až 1 500 000 Kč",
+                    "noProductName": "Získejte až 1 500 000 Kč",
                     "title": "{type} čeká zde",
                     "productCreditCardName": "Kreditka",
                     "productExpressName": "Půjčka",
@@ -975,8 +989,8 @@
                     "tabTitle": "Máme pro Vás připraveno",
                     "productFlexiInfo": "<b>Kontokorent Flexi Business až {amount}</b> s úrokem od {rate} p. a. který platíte, jen když jej čerpáte",
                     "productFlexiTopUpInfo": "<b>Navýšení kontokorentu Flexi Business až na {amount}</b> s úrokem od {rate}",
-                    "productExpressInfo": "<b>O 33 % nižší úrok na úvěr Expres Business.</b> Získejte až {amount} Kč online.",
-                    "productCreditCardInfo": "<b>Moneta Business Card s limitem až {amount}</b> Vám vrátí 5 % za každé tankování, po dobu půl roku až 1 000 Kč měsíčně."
+                    "productExpressInfo": "<b>O 33 % nižší úrok na úvěr Expres Business.</b> Získejte až {amount} Kč online.",
+                    "productCreditCardInfo": "<b>Moneta Business Card s limitem až {amount}</b> Vám vrátí 5 % za každé tankování, po dobu půl roku až 1 000 Kč měsíčně."
                 },
                 "needMore": {
                     "enabled": true,
@@ -1090,16 +1104,16 @@
                     ]
                 },
                 "paymentCrossSell": {
-                    "title": "Z části vašeho vkladu můžete získat 20 % za každý rok vašeho spoření při založení doplňkového penzijního spoření.",
+                    "title": "Z části vašeho vkladu můžete získat 20 % za každý rok vašeho spoření při založení doplňkového penzijního spoření.",
                     "button": "Založit penzijní spoření"
                 },
                 "paymentVictoryCrossSell": {
                     "title": "Hotovo! Platba je odeslaná.",
-                    "detail": "Z části vašeho vkladu můžete získat 20 % založením doplňkového penzijního spoření",
+                    "detail": "Z části vašeho vkladu můžete získat 20 % založením doplňkového penzijního spoření",
                     "bullets": [
                         "Spořící účet už máte",
                         "Otevřete si penzijní spoření jednoduše online",
-                        "Ze spořicího účtu si na něj vložte 20 400 Kč ročně a díky státnímu příspěvku 4 080 Kč získáte roční zhodnocení vlastního vkladu 20 %."
+                        "Ze spořicího účtu si na něj vložte 20 400 Kč ročně a díky státnímu příspěvku 4 080 Kč získáte roční zhodnocení vlastního vkladu 20 %."
                     ],
                     "primaryButton": "Založit penzijní spoření",
                     "secondaryButton": "Zpět na Přehled"
@@ -1108,15 +1122,15 @@
             "paymentOffers": [
                 {
                     "salesProdType": "13027",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 2,8 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 2,8 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>2,8 % ročně bez podmínek</b>",
+                            "title": "<b>2,8 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1130,7 +1144,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 2,8 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 2,8 % p. a.",
                         "actionData": "SAVINGSACCOUNT",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1139,15 +1153,15 @@
                 },
                 {
                     "salesProdType": "13027",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 2,8 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 2,8 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>2,8 % ročně bez podmínek</b>",
+                            "title": "<b>2,8 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1161,7 +1175,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 2,8 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 2,8 % p. a.",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1170,15 +1184,15 @@
                 },
                 {
                     "salesProdType": "13043",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,1 % ročně bez podmínek</b>",
+                            "title": "<b>3,1 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1192,7 +1206,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,1 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,1 % p. a.",
                         "actionData": "SAVINGSACCOUNT",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1201,15 +1215,15 @@
                 },
                 {
                     "salesProdType": "13043",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,1 % ročně bez podmínek</b>",
+                            "title": "<b>3,1 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1223,7 +1237,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,1 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,1 % p. a.",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1232,15 +1246,15 @@
                 },
                 {
                     "salesProdType": "13044",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,65 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,65 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,65 % ročně bez podmínek</b>",
+                            "title": "<b>3,65 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 3. 2027",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1254,7 +1268,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,65 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,65 % p. a.",
                         "actionData": "SAVINGSACCOUNT",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1263,15 +1277,15 @@
                 },
                 {
                     "salesProdType": "13044",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,65 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,65 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,65 % ročně bez podmínek</b>",
+                            "title": "<b>3,65 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 3. 2027",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1285,7 +1299,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,65 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,65 % p. a.",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1294,15 +1308,15 @@
                 },
                 {
                     "salesProdType": "13050",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,4 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,4 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,4 % ročně bez podmínek</b>",
+                            "title": "<b>3,4 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1316,7 +1330,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,4 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,4 % p. a.",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
                         "ibAnalyticsCode": "Retention Savings Banner VIP"
@@ -1325,15 +1339,15 @@
                 },
                 {
                     "salesProdType": "13051",
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,5 % p. a.",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,9 % p. a.",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "<b>3,5 % ročně bez podmínek</b>",
+                            "title": "<b>3,9 % ročně bez podmínek</b>",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 31. 12. 2026",
+                            "title": "Úrokovou sazbu Vám garantujeme do 31. 3. 2027",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1347,7 +1361,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 3,5 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 3,9 % p. a.",
                         "actionData": "SAVINGSACCOUNT",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
@@ -1356,16 +1370,16 @@
                     "secondaryButton": "Pokračovat v platbě"
                 },
                 {
-                    "salesProdType": "13039",
-                    "title": "SUPER NABÍDKA!\nNOVÝ spořicí účet s úrokem 2,6 % p. a. BEZ PODMÍNEK. Proč tedy posílat peníze jinam?",
+                    "salesProdType": "13042",
+                    "title": "SUPER NABÍDKA!\nNOVÝ spořicí účet s úrokem 4,5 % p. a. Proč tedy posílat peníze jinam?",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "2,6 % p. a. ročně do 1 000 000 Kč bez jakýchkoliv podmínek",
+                            "title": "4,5 % p. a. ročně do 250 000 Kč. První měsíc bez podmínek.",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "GARANCE úroku 2,6 % p. a. do 31. 12. 2026",
+                            "title": "Poté stačí <b>5 plateb kartou a příjem na běžný účet min. 20 000 Kč</b>",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1379,7 +1393,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Spořit s úrokem 2,6 % p. a.",
+                        "actionLabelText": "Spořit s úrokem 4,5 % p. a.",
                         "actionData": "SAVINGSACCOUNT",
                         "conversionDeeplink": "SACONVERSION_RETENTION",
                         "ibRoute": "/savings/savingsAccountPromo",
@@ -1389,28 +1403,20 @@
                 },
                 {
                     "salesProdType": "14001",
-                    "title": "Své peníze můžete převést také na termínovaný vklad s úrokem až 3,7 % p. a. Proč je tedy posílat jinam?",
+                    "title": "Své peníze můžete převést také na termínovaný vklad s úrokem až 4,1 % p.a. Proč je tedy posílat jinam?",
                     "icon": "vacation",
                     "bullets": [
                         {
-                            "title": "Získáte až 3,7 % p. a. ročně bez podmínek a maximálního limitu",
+                            "title": "Získáte až 4,1 % p.a. bez podmínek.",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Od 15 000 Kč bez maximálního limitu",
+                            "title": "Od 15 000 Kč, bez maximálního limitu.",
                             "icon": "starFill"
                         },
                         {
-                            "title": "Na 1, 3, 6 nebo 12 měsíců",
+                            "title": "Na 1 měsíc až 5 let.",
                             "icon": "calendarClockFill"
-                        },
-                        {
-                            "title": "Žádné poplatky. Jak jste u nás zvyklí",
-                            "icon": "tickFill"
-                        },
-                        {
-                            "title": "Sjednání z pohodlí domova jednoduše online",
-                            "icon": "smartBankaFill"
                         }
                     ],
                     "primaryButton": {
@@ -1424,7 +1430,7 @@
                 },
                 {
                     "salesProdType": "43005",
-                    "title": "Z části vašeho vkladu můžete získat 20 % založením doplňkového penzijního spoření.",
+                    "title": "Z části vašeho vkladu můžete získat 20 % založením doplňkového penzijního spoření.",
                     "icon": "vacation",
                     "bullets": [
                         {
@@ -1432,7 +1438,7 @@
                             "icon": "tickFill"
                         },
                         {
-                            "title": "Ze spořicího účtu si na něj vložte 20 400 Kč ročně a díky státnímu příspěvku 4 080 Kč získáte roční zhodnocení vlastního vkladu 20 %.",
+                            "title": "Ze spořicího účtu si na něj vložte 20 400 Kč ročně a díky státnímu příspěvku 4 080 Kč získáte roční zhodnocení vlastního vkladu 20 %.",
                             "icon": "starsAltFill"
                         },
                         {
@@ -1451,7 +1457,7 @@
                 },
                 {
                     "salesProdType": "14007",
-                    "title": "Mimořádná nabídka pro vás.\nTermínovaný vklad s úrokem 3,7 % ročně",
+                    "title": "Mimořádná nabídka pro vás.\nTermínovaný vklad s úrokem 3,7 % ročně",
                     "icon": "moneta",
                     "bullets": [
                         {
@@ -1469,7 +1475,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Termínovaný vklad s úrokem 3,7 %",
+                        "actionLabelText": "Termínovaný vklad s úrokem 3,7 %",
                         "actionData": "JTVETB",
                         "ibRoute": "/application/savingsTermDeposit/offer",
                         "ibAnalyticsCode": "Retention Savings Banner JTV"
@@ -1478,7 +1484,7 @@
                 },
                 {
                     "salesProdType": "14008",
-                    "title": "Mimořádná nabídka pro vás.\nTermínovaný vklad s úrokem 3,7 % ročně",
+                    "title": "Mimořádná nabídka pro vás.\nTermínovaný vklad s úrokem 3,7 % ročně",
                     "icon": "moneta",
                     "bullets": [
                         {
@@ -1496,7 +1502,7 @@
                     ],
                     "primaryButton": {
                         "actionType": "APPPAGE",
-                        "actionLabelText": "Termínovaný vklad s úrokem 3,7 %",
+                        "actionLabelText": "Termínovaný vklad s úrokem 3,7 %",
                         "actionData": "JTVETB",
                         "ibRoute": "/application/savingsTermDeposit/offer",
                         "ibAnalyticsCode": "Retention Savings Banner JTV"
@@ -1533,15 +1539,15 @@
             ],
             "retentionOffer": {
                 "savings": {
-                    "title": "SUPER NABÍDKA!\nNOVÝ spořicí účet s úrokem 3,1 % p. a. BEZ PODMÍNEK. Proč tedy posílat peníze jinam?",
+                    "title": "SUPER NABÍDKA!\nNOVÝ spořicí účet s úrokem 3,1 % p. a. BEZ PODMÍNEK. Proč tedy posílat peníze jinam?",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "3,1 % p. a. ročně do {amount} bez jakýchkoliv podmínek",
+                            "title": "3,1 % p. a. ročně do {amount} bez jakýchkoliv podmínek",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "GARANCE úroku 3,1 % p. a. do 30. 9. 2025",
+                            "title": "GARANCE úroku 3,1 % p. a. do 30. 9. 2025",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1553,23 +1559,23 @@
                             "icon": "clockRotateLeftFill"
                         }
                     ],
-                    "primaryButton": "Spořit s úrokem 3,1 % p. a.",
+                    "primaryButton": "Spořit s úrokem 3,1 % p. a.",
                     "secondaryButton": "Pokračovat v platbě"
                 },
                 "savingsActive": {
-                    "title": "SKVĚLÁ NABÍDKA PRO AKTIVNÍ KLIENTY\nSpořicí účet s úrokovou sazbou až 5,0 % p. a. bez omezení výše vkladu",
+                    "title": "SKVĚLÁ NABÍDKA PRO AKTIVNÍ KLIENTY\nSpořicí účet s úrokovou sazbou až 5,0 % p. a. bez omezení výše vkladu",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "Zhodnocení 5,0 % p. a. za aktivní využívání běžného účtu",
+                            "title": "Zhodnocení 5,0 % p. a. za aktivní využívání běžného účtu",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Pro získání sazby 5,0 % p. a. stačí, když Vám na běžný účet přijde alespoň 15 000 Kč měsíčně a 10x zaplatíte platební kartou.",
+                            "title": "Pro získání sazby 5,0 % p. a. stačí, když Vám na běžný účet přijde alespoň 15 000 Kč měsíčně a 10x zaplatíte platební kartou.",
                             "icon": "calendarClockFill"
                         },
                         {
-                            "title": "Základní sazbu 4,6 % p. a. Vám garantujeme do 2. 6. 2024",
+                            "title": "Základní sazbu 4,6 % p. a. Vám garantujeme do 2. 6. 2024",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1585,19 +1591,19 @@
                             "icon": "clockRotateLeftFill"
                         }
                     ],
-                    "primaryButton": "Začít spořit s úrokem 5,0 % p. a.",
+                    "primaryButton": "Začít spořit s úrokem 5,0 % p. a.",
                     "secondaryButton": "Zpět na přehled"
                 },
                 "savingsVIP": {
-                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.\n\nBEZ PODMÍNEK\n a NEOMEZENOU VÝŠÍ VKLADU",
+                    "title": "MIMOŘÁDNÝ spořicí účet s úrokem 3,1 % p. a.\n\nBEZ PODMÍNEK\n a NEOMEZENOU VÝŠÍ VKLADU",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "3,1 % ročně bez podmínek",
+                            "title": "3,1 % ročně bez podmínek",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Úrokovou sazbu Vám garantujeme do 30. 9. 2025",
+                            "title": "Úrokovou sazbu Vám garantujeme do 30. 9. 2025",
                             "icon": "calendarClockFill"
                         },
                         {
@@ -1613,32 +1619,24 @@
                             "icon": "clockRotateLeftFill"
                         }
                     ],
-                    "primaryButton": "Otevřít spořicí účet 3,1 % p. a.",
+                    "primaryButton": "Otevřít spořicí účet 3,1 % p. a.",
                     "secondaryButton": "Nemám zájem"
                 },
                 "termDeposit": {
-                    "title": "Své peníze můžete převést také na termínovaný vklad s úrokem až 3,7 % p. a. Proč je tedy posílat jinam?",
+                    "title": "Své peníze můžete převést také na termínovaný vklad s úrokem až 4,5 % p.a. Proč je tedy posílat jinam?",
                     "icon": "savings",
                     "bullets": [
                         {
-                            "title": "Získáte až 3,7 % ročně bez podmínek a maximálního limitu",
+                            "title": "Získáte až 4,5 % p.a. bez podmínek.",
                             "icon": "starsAltFill"
                         },
                         {
-                            "title": "Od 15 000 Kč bez maximálního limitu",
+                            "title": "Od 15 000 Kč, bez maximálního limitu.",
                             "icon": "starFill"
                         },
                         {
-                            "title": "Na 1, 3, 6 nebo 12 měsíců",
+                            "title": "Na 1 měsíc až 5 let.",
                             "icon": "calendarClockFill"
-                        },
-                        {
-                            "title": "Žádné poplatky. Jak jste u nás zvyklí",
-                            "icon": "tickFill"
-                        },
-                        {
-                            "title": "Sjednání z pohodlí domova přes Smart Banku",
-                            "icon": "smartBankaFill"
                         }
                     ],
                     "primaryButton": "Sjednat termínovaný vklad",
