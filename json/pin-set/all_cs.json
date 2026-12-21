@@ -58,6 +58,24 @@
                     }
                 ],
                 "primaryButton": "Zpět na Přehled"
+            },
+            "failed": {
+                "title": "Vše proběhlo úspěšně.\nVaší kartě byl přidělen automaticky vygenerovaný PIN.",
+                "bullets": [
+                    {
+                        "icon": "triangleExclamationFill",
+                        "title": "Naše systémy nám bohužel momentálně neumožnily nastavit PIN podle Vašeho výběru."
+                    },
+                    {
+                        "icon": "searchFill",
+                        "title": "PIN ke kartě naleznete v detailu karty jako <b>Možnosti PIN</b>."
+                    },
+                    {
+                        "icon": "pendingFill",
+                        "title": "Nastavení vlastního PINu můžete provést <b>po doručení fyzické karty</b>."
+                    }
+                ],
+                "primaryButton": "Zpět na Přehled"
             }
         }
     }

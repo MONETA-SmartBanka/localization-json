@@ -58,6 +58,24 @@
                     }
                 ],
                 "primaryButton": "Back to Overview"
+            },
+            "failed": {
+                "title": "All done!\nYour card has been assigned an automatically generated PIN.",
+                "bullets": [
+                    {
+                        "icon": "triangleExclamationFill",
+                        "title": "Unfortunately, we couldn’t set the PIN you chose."
+                    },
+                    {
+                        "icon": "searchFill",
+                        "title": "To see your card PIN, select <b>PIN</b> in the card details."
+                    },
+                    {
+                        "icon": "pendingFill",
+                        "title": "You can set your own PIN <b>once your physical card arrives</b>."
+                    }
+                ],
+                "primaryButton": "Back to Overview"
             }
         }
     }
