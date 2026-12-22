@@ -61,13 +61,22 @@
                     "analyticsId": "more_savings"
                 },
                 {
-                    "title": "Investments and Investment Products",
+                    "title": "Mutual funds",
                     "listIcon": "investmentsFill",
                     "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
                     "shouldCheckEligibility": false,
                     "actionType": "APPPAGE",
                     "actionValue": "INVESTMENTS",
                     "analyticsId": "more_investments"
+                },
+                {
+                    "title": "Investment certificates",
+                    "listIcon": "extraFill",
+                    "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
+                    "shouldCheckEligibility": false,
+                    "actionType": "APPPAGE",
+                    "actionValue": "INVESTMENT_CERTIFICATES",
+                    "analyticsId": "more_investmentCertificates"
                 },
                 {
                     "title": "Term Deposit",
@@ -421,7 +430,7 @@
                 },
                 {
                     "title": "Manage Categories",
-                    "listIcon": "graphFill",
+                    "listIcon": "extraFill",
                     "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
                     "shouldCheckEligibility": false,
                     "showInRestrictedSb": true,
