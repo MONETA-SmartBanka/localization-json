@@ -1,0 +1,82 @@
+{
+    "status": "OK",
+    "responseObject": {
+        "scenes": {
+            "createPin": {
+                "title": "Vytvořte si PIN k nové kartě",
+                "description": "Zvolte takový, který nebude snadné uhodnout.",
+                "primaryButton": "Potvrdit"
+            },
+            "confirmPin": {
+                "title": "Potvrďte PIN",
+                "primaryButton": "Potvrdit",
+                "errorTitle": "Zadejte PIN znovu",
+                "errorDescription": "PIN kódy se neshodují. Zadejte ho prosím ještě jednou."
+            },
+            "sign": {
+                "title": "Potvrďte heslem do aplikace"
+            },
+            "busyLoader": {
+                "title": "Chvilku strpení, všechno to musíme zkontrolovat",
+                "detail": "Brzy budeme pokračovat."
+            },
+            "victoryPlastic": {
+                "title": "Hotovo!",
+                "bullets": [
+                    {
+                        "icon": "envelopeFill",
+                        "title": "Nová karta vám dorazí <b>do 14 dnů</b> s instrukcemi k aktivaci."
+                    },
+                    {
+                        "icon": "mobileFill",
+                        "title": "Kartu si můžete <b>přidat do mobilu už nyní</b> a okamžitě s ní platit."
+                    }
+                ],
+                "primaryButton": "Přejít na Přehled"
+            },
+            "victoryVirtual": {
+                "title": "Hotovo!",
+                "bullets": [
+                    {
+                        "icon": "mobileFill",
+                        "title": "Kartu si můžete <b>přidat do mobilu už nyní</b> a okamžitě s ní platit."
+                    }
+                ],
+                "primaryButton": "Přejít na Přehled"
+            },
+            "longProcess": {
+                "title": "Máte hotovo, ale vyčkejte na potvrzující SMS",
+                "description": "PIN je nastavený. Jakmile bude vše dokončeno, obdržíte SMS a kartu můžete začít používat.",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "title": "Vlastní PIN je nastavený."
+                    },
+                    {
+                        "icon": "smsFill",
+                        "title": "Kartu můžete začít používat, jakmile obdržíte SMS."
+                    }
+                ],
+                "primaryButton": "Zpět na Přehled"
+            },
+            "failed": {
+                "title": "Vše proběhlo úspěšně.\nVaší kartě byl přidělen automaticky vygenerovaný PIN.",
+                "bullets": [
+                    {
+                        "icon": "triangleExclamationFill",
+                        "title": "Naše systémy nám bohužel momentálně neumožnily nastavit PIN podle Vašeho výběru."
+                    },
+                    {
+                        "icon": "searchFill",
+                        "title": "PIN ke kartě naleznete v detailu karty jako <b>Možnosti PIN</b>."
+                    },
+                    {
+                        "icon": "pendingFill",
+                        "title": "Nastavení vlastního PINu můžete provést <b>po doručení fyzické karty</b>."
+                    }
+                ],
+                "primaryButton": "Zpět na Přehled"
+            }
+        }
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "status": "OK",
+    "responseObject": {
+        "scenes": {
+            "createPin": {
+                "title": "Create a PIN for your new card",
+                "description": "Choose one that won't be easy to guess.",
+                "primaryButton": "Continue"
+            },
+            "confirmPin": {
+                "title": "Confirm your PIN",
+                "primaryButton": "Continue",
+                "errorTitle": "Enter PIN again",
+                "errorDescription": "PINs do not match. Please try again."
+            },
+            "sign": {
+                "title": "Confirm with your app passcode"
+            },
+            "busyLoader": {
+                "title": "Please wait, we are checking everything",
+                "detail": "We will continue shortly."
+            },
+            "victoryPlastic": {
+                "title": "Done!",
+                "bullets": [
+                    {
+                        "icon": "envelopeFill",
+                        "title": "Your new card will arrive <b>within 14 days</b>, along with activation instructions."
+                    },
+                    {
+                        "icon": "mobileFill",
+                        "title": "You can <b>add</b> the card <b>to your phone right now</b> and start paying immediately."
+                    }
+                ],
+                "primaryButton": "Back to Overview"
+            },
+            "victoryVirtual": {
+                "title": "Done!",
+                "bullets": [
+                    {
+                        "icon": "mobileFill",
+                        "title": "You can <b>add</b> the card <b>to your phone right now</b> and start paying immediately."
+                    }
+                ],
+                "primaryButton": "Back to Overview"
+            },
+            "longProcess": {
+                "title": "All done! Please wait for a confirmation SMS",
+                "description": "Your PIN is set. Once everything is ready, you’ll receive an SMS and can start using your card.",
+                "bullets": [
+                    {
+                        "icon": "tickFill",
+                        "title": "Your custom PIN is set."
+                    },
+                    {
+                        "icon": "smsFill",
+                        "title": "You can start using your card once you receive the SMS."
+                    }
+                ],
+                "primaryButton": "Back to Overview"
+            },
+            "failed": {
+                "title": "All done!\nYour card has been assigned an automatically generated PIN.",
+                "bullets": [
+                    {
+                        "icon": "triangleExclamationFill",
+                        "title": "Unfortunately, we couldn’t set the PIN you chose."
+                    },
+                    {
+                        "icon": "searchFill",
+                        "title": "To see your card PIN, select <b>PIN</b> in the card details."
+                    },
+                    {
+                        "icon": "pendingFill",
+                        "title": "You can set your own PIN <b>once your physical card arrives</b>."
+                    }
+                ],
+                "primaryButton": "Back to Overview"
+            }
+        }
+    }
+}
