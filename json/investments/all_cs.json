@@ -25,7 +25,8 @@
             "title": "Tyto produkty právě teď v nabídce nemáme",
             "description": "Prohlédněte si jiné.",
             "primaryButton": "Resetovat filtr"
-        }
+        },
+        "certificateReturnNote": "Návrat minimálně 100% investice za předem stanovených podmínek"
     },
     "screens": {
         "disclaimer": {
@@ -2527,7 +2528,8 @@
                         "title": "Stupeň rizika (dle SRRI)",
                         "detail": "{risk}. stupeň",
                         "info": {
-                            "title": "{riskInfoValue}"
+                            "title": "Stupeň rizika (dle SRRI)",
+                            "detail": "{riskInfoValue}"
                         }
                     },
                     {
@@ -2539,6 +2541,7 @@
                         "detail": "{targetMarket.knowledge}"
                     }
                 ],
+                "warningTitle": "Upozornění",
                 "info": "Fond není vhodný pro klienty, kteří nejsou ochotni akceptovat případnou ztrátu."
             },
             "riskInfo": {
@@ -5652,7 +5655,7 @@
                     "documents": [
                         {
                             "title": "Brožura",
-                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-statut"
+                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-brozura"
                         },
                         {
                             "title": "Emisní podmínky",
@@ -5664,7 +5667,7 @@
                         },
                         {
                             "title": "Statut",
-                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-brozura"
+                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-statut"
                         },
                         {
                             "title": "Slovníček pojmů",
@@ -9402,6 +9405,22 @@
                         "detail": "Investovat můžete už od 500 Kč."
                     }
                 ],
+                "noProductBulletsV2": [
+                    {
+                        "title": "Jednorázové i pravidelné investice",
+                        "detail": "Na výběr máte více než 40 renomovaných investičních produktů z celého světa."
+                    },
+                    {
+                        "title": "Začít můžete i s malými částkami",
+                        "detail": "Investovat můžete už od 500 Kč."
+                    },
+                    {
+                        "title": "V korunách i v eurech"
+                    },
+                    {
+                        "title": "Investovat můžete do podílových fondů a investičních certifikátů"
+                    }
+                ],
                 "noProductActionBullet": {
                     "icon": "chartLineUpFill",
                     "title": "Chci zhodnotit mé peníze",
@@ -9970,7 +9989,14 @@
                 "creationDate": "Datum vzniku",
                 "buyFee": "Poplatek při nákupu",
                 "sellFee": "Poplatek při prodeji",
-                "titleDocuments": "Dokumenty ke stažení"
+                "titleDocuments": "Dokumenty ke stažení",
+                "brochureDocumentTitle": "Brožura",
+                "certificateEarlySaleFee": "Poplatek při předčasném prodeji",
+                "certificateFixedSaleFee": "Fixní poplatek při předčasném prodeji",
+                "certificateMaturity": "Datum splatnosti",
+                "certificateMaturityDescription": "Dle podmínek certifikátu",
+                "certificatePurchaseDeadline": "K dispozici pro nákup do: {date}",
+                "certificateUnitValue": "Hodnota 1 kusu"
             }
         },
         "detailSheet": {
@@ -9989,7 +10015,8 @@
             "detail": "{type}, {profile} pro investice na {term} a více let.",
             "statementDIP": "dlouhodobého investičního produktu",
             "statementInvestment": "investičních produktů",
-            "standingOrders": "Trvalé příkazy"
+            "standingOrders": "Trvalé příkazy",
+            "actionCertificateWorks": "Jak certifikát funguje"
         },
         "transactionHistory": {
             "thisMonthTransactionGroupTitle": "Tento měsíc",
@@ -10414,6 +10441,24 @@
                     {
                         "id": "MIX",
                         "text": "Smíšený"
+                    }
+                ]
+            },
+            "productTypeV2": {
+                "id": "productTypeV2",
+                "title": "Typ produktu",
+                "options": [
+                    {
+                        "id": "all",
+                        "text": "Vše"
+                    },
+                    {
+                        "id": "GUARANTEED_CERTIFICATE",
+                        "text": "Garantovaný certifikát"
+                    },
+                    {
+                        "id": "FUND",
+                        "text": "Podílový fond"
                     }
                 ]
             },

@@ -25,7 +25,8 @@
             "title": "We don't currently offer these products",
             "description": "Take a look at other options.",
             "primaryButton": "Clear filters"
-        }
+        },
+        "certificateReturnNote": "Návrat minimálně 100% investice za předem stanovených podmínek"
     },
     "screens": {
         "disclaimer": {
@@ -2556,7 +2557,8 @@
                         "title": "Risk tolerance (by SRRI)",
                         "detail": "Level of risk {risk}",
                         "info": {
-                            "title": "{riskInfoValue}"
+                            "title": "Stupeň rizika (dle SRRI)",
+                            "detail": "{riskInfoValue}"
                         }
                     },
                     {
@@ -2568,6 +2570,7 @@
                         "detail": "{targetMarket.knowledge}"
                     }
                 ],
+                "warningTitle": "Upozornění",
                 "info": "The fund is not suited for clients who could suffer considerable financial distress in case of loss."
             },
             "riskInfo": {
@@ -5095,7 +5098,7 @@
                             "url": "https://www.moneta.cz/documents/20143/28574658/mmb-gcuste107-kid.pdf"
                         },
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/20143/28574658/mmb-gcuste107-brozura.pdf"
                         },
                         {
@@ -5172,7 +5175,7 @@
                             "url": "https://www.moneta.cz/documents/20143/29410013/mmb-gclmge-prospekt.pdf"
                         },
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/20143/29410013/mmb-gclmge-brozura.pdf"
                         },
                         {
@@ -5245,7 +5248,7 @@
                     "kiidUrl": "https://www.moneta.cz/documents/20143/30234070/mmb-gcmaa-kid.pdf",
                     "documents": [
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/20143/30234070/mmb-gcmaa-brozura.pdf"
                         },
                         {
@@ -5326,7 +5329,7 @@
                     "kiidUrl": "https://www.moneta.cz/documents/d/guest/mmb-gcet-50-kid",
                     "documents": [
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/d/guest/mmb-gcet-50-brozura"
                         },
                         {
@@ -5407,7 +5410,7 @@
                     "kiidUrl": "https://www.moneta.cz/documents/d/guest/mmb-gcmac-kid",
                     "documents": [
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/d/guest/mmb-gcmac-brozura"
                         },
                         {
@@ -5492,7 +5495,7 @@
                     "kiidUrl": "https://www.moneta.cz/documents/d/guest/mmb-gcmaa-10-kid",
                     "documents": [
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/d/guest/mmb-gcmaa-10-brozura"
                         },
                         {
@@ -5577,7 +5580,7 @@
                     "kiidUrl": "https://www.moneta.cz/documents/20143/31155383/mmb-gcepa-8-kid.pdf",
                     "documents": [
                         {
-                            "title": "Brochure",
+                            "title": "Brožura",
                             "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-brozura"
                         },
                         {
@@ -5652,8 +5655,8 @@
                     "kiidUrl": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-kid",
                     "documents": [
                         {
-                            "title": "Brochure",
-                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-statut"
+                            "title": "Brožura",
+                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-brozura"
                         },
                         {
                             "title": "Issue Terms",
@@ -5665,7 +5668,7 @@
                         },
                         {
                             "title": "Statut",
-                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-brozura"
+                            "url": "https://www.moneta.cz/documents/d/guest/mmb-gcepa-8-statut"
                         },
                         {
                             "title": "Glossary",
@@ -9390,6 +9393,22 @@
                         "detail": "You can start investing from CZK 500."
                     }
                 ],
+                "noProductBulletsV2": [
+                    {
+                        "title": "Jednorázové i pravidelné investice",
+                        "detail": "Na výběr máte více než 40 renomovaných investičních produktů z celého světa."
+                    },
+                    {
+                        "title": "Začít můžete i s malými částkami",
+                        "detail": "Investovat můžete už od 500 Kč."
+                    },
+                    {
+                        "title": "V korunách i v eurech"
+                    },
+                    {
+                        "title": "Investovat můžete do podílových fondů a investičních certifikátů"
+                    }
+                ],
                 "noProductActionBullet": {
                     "icon": "chartLineUpFill",
                     "title": "I want to grow my money",
@@ -9958,7 +9977,14 @@
                 "creationDate": "Creation Date",
                 "buyFee": "Purchase fee",
                 "sellFee": "Sale fee",
-                "titleDocuments": "Documents"
+                "titleDocuments": "Documents",
+                "brochureDocumentTitle": "Brožura",
+                "certificateEarlySaleFee": "Poplatek při předčasném prodeji",
+                "certificateFixedSaleFee": "Fixní poplatek při předčasném prodeji",
+                "certificateMaturity": "Datum splatnosti",
+                "certificateMaturityDescription": "Dle podmínek certifikátu",
+                "certificatePurchaseDeadline": "K dispozici pro nákup do: {date}",
+                "certificateUnitValue": "Hodnota 1 kusu"
             }
         },
         "detailSheet": {
@@ -9977,7 +10003,8 @@
             "detail": "{type}, {profile} for investments for {term} and more years.",
             "statementDIP": "long-term investment fund",
             "statementInvestment": "mutual funds",
-            "standingOrders": "Standing orders"
+            "standingOrders": "Standing orders",
+            "actionCertificateWorks": "Jak certifikát funguje"
         },
         "transactionHistory": {
             "thisMonthTransactionGroupTitle": "This month",
@@ -10407,6 +10434,24 @@
                     {
                         "id": "MIX",
                         "text": "Multi-asset"
+                    }
+                ]
+            },
+            "productTypeV2": {
+                "id": "productTypeV2",
+                "title": "Product type",
+                "options": [
+                    {
+                        "id": "all",
+                        "text": "All"
+                    },
+                    {
+                        "id": "GUARANTEED_CERTIFICATE",
+                        "text": "Guaranteed certificate"
+                    },
+                    {
+                        "id": "FUND",
+                        "text": "Mutual fund"
                     }
                 ]
             },

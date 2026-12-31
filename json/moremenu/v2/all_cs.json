@@ -61,13 +61,22 @@
                     "analyticsId": "more_savings"
                 },
                 {
-                    "title": "Investice a investiční produkty",
+                    "title": "Podílové fondy",
                     "listIcon": "investmentsFill",
                     "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
                     "shouldCheckEligibility": false,
                     "actionType": "APPPAGE",
                     "actionValue": "INVESTMENTS",
                     "analyticsId": "more_investments"
+                },
+                {
+                    "title": "Investiční certifikáty",
+                    "listIcon": "extraFill",
+                    "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
+                    "shouldCheckEligibility": false,
+                    "actionType": "APPPAGE",
+                    "actionValue": "INVESTMENT_CERTIFICATES",
+                    "analyticsId": "more_investmentCertificates"
                 },
                 {
                     "title": "Termínovaný vklad",
@@ -421,7 +430,7 @@
                 },
                 {
                     "title": "Správa kategorií",
-                    "listIcon": "graphFill",
+                    "listIcon": "extraFill",
                     "userClientTypeList": ["FO", "FOP", "PO", "ZAM", "ZDRAV"],
                     "shouldCheckEligibility": false,
                     "showInRestrictedSb": true,
